@@ -1,1 +1,1 @@
-OS tutoriais relacionados a API devem ficar aqui.
+Os tutoriais relacionados a API devem ficar aqui.
