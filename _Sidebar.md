@@ -1,1 +1,1 @@
-* [Utilizando a API JavaScript do Google Maps](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Utilizando-o-Maps-JavaScript-API)
+* [Utilizando a API JavaScript do Google Maps](https://github.com/ES2-UFPI/404-api/wiki/Utilizando-o-Maps-JavaScript-API)
