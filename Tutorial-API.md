@@ -1,1 +1,0 @@
-Os tutoriais relacionados a API devem ser colocador aqui.
